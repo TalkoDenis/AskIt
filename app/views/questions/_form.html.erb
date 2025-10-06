@@ -1,0 +1,13 @@
+<% @questions.each do |question| %>
+  <h2><%= question.title  %> </h2>
+
+  <time> 
+    <%= question.created_at %>  
+  </time>
+
+  <p>
+    <%= question.body %>
+    <br>
+    <%= link_to 'Edit', edit_question_path(question) %>
+  </p>
+<% end %>
