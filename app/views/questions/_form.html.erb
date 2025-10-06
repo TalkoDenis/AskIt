@@ -1,13 +1,14 @@
-<% @questions.each do |question| %>
-  <h2><%= question.title  %> </h2>
+<% form_with model: @question do |f| %>
 
-  <time> 
-    <%= question.created_at %>  
-  </time>
+  <div>
+    <%= f.label :title %>
+    <%= f.text_field :title %>
+  </div>
 
-  <p>
-    <%= question.body %>
-    <br>
-    <%= link_to 'Edit', edit_question_path(question) %>
-  </p>
+  <div>
+    <%= f.label :body %>
+    <%= f.text_area :body %>
+  </div>
+
+  <%= f.submit "Submit question" %>
 <% end %>
