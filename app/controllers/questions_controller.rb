@@ -6,7 +6,7 @@ class QuestionsController < ApplicationController
   def destroy
     @question = Question.find_by id: params[:id]
     @question.destroy
-    redirect_to question_params
+    redirect_to question_path
   end
   
   def edit
@@ -16,7 +16,7 @@ class QuestionsController < ApplicationController
   def update
     @question = Question.find_by id: params[:id]
     if @question.update question_params
-      redirect_to question_params
+      redirect_to question_path
     else
       render :edit
     end
@@ -33,7 +33,7 @@ class QuestionsController < ApplicationController
   def create
     @question = Question.new question_params
     if @question.save
-      redirect_to question_params
+      redirect_to question_path
     else
       render :new
     end
