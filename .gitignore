@@ -32,3 +32,25 @@
 
 # Ignore master key for decrypting credentials and more.
 /config/master.key
+
+# Ignore bundler config.
+/.bundle
+
+# Ignore all logfiles and tempfiles.
+/log/*
+!/log/.keep
+/tmp
+!/tmp/.keep
+
+# Ignore uploaded files in development.
+/storage/*
+!/storage/.keep
+
+# Ignore system files
+.DS_Store
+.env
+.byebug_history
+
+# Ignore IDE/editor settings
+/.idea
+/.vscode
